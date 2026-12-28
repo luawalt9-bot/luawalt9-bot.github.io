@@ -184,9 +184,15 @@ float raf(float x){return .28+.72*ss(.34,.74,n2(vec2(x*.024-T*.36,T*.05)));}
 void viento(inout vec4 o,vec2 w,float px){
  float G=raf(w.x);
  if(w.y<56.){vec3 m=w.y>0.?textureLod(Q,vec2(w.x/100.,w.y/56.),0.).rgb:vec3(0);float fin=ss(55.8,54.6,w.y);
-  float dx=pow(m.r,1.35)*(1.5*G-.35+.42*G*sin(T*1.25+w.x*.035))+m.g*G*(2.0+1.1*sin(T*3.3-w.x*.9));
-  vec2 fl=(vec2(n2(w*.5+vec2(-T*2.,T*.6)),n2(w*.5+vec2(7.-T*1.8,-T*.7)))-.5)*.75*ss(.30,.55,m.r)*G;
-  o=tile(w-(vec2(dx,0)+fl)*fin);
+  // cada arbol se inclina entero desde la base: el mismo empuje para toda la copa, nada de ruido ni de mascara (eso lo derretia)
+  float hg=clamp((47.-w.y)/36.,0.,1.),hp=clamp((47.-w.y)/13.,0.,1.),Ga=raf(17.),Gb=raf(80.);
+  float dx=hg*hg*ss(0.,12.,w.x)*ss(48.3,46.2,w.x)*(.42*Ga+.26*(.5+.5*Ga)*sin(T*.85)+.07*sin(T*1.9+1.))
+   +hp*hp*ss(62.,66.,w.x)*(.16*Gb+.17*(.4+.6*Gb)*sin(T*1.35-w.x*.10))
+   +m.g*G*(.7+.6*sin(T*2.6-w.x*.5));
+  o=tile(w-vec2(dx*fin,0));
+  // la brisa se nota en la luz que recorre las hojas
+  float hoja=ss(.02,.16,o.g-o.r)+ss(.10,.30,o.g-o.b)*ss(.0,.10,o.g-o.r*.92);hoja=min(hoja,1.)*ss(.18,.34,m.r);
+  o.rgb*=1.+hoja*.16*(ss(.42,.74,n2(vec2(w.x*.11-T*.62+w.y*.05,w.y*.16+T*.05)))-.3);
   float ba=n2(vec2(w.x*.10-T*1.05+w.y*.22,w.y*.40+T*.03));
   o.rgb+=vec3(.15,.17,.04)*ss(.58,.70,ba)*G*m.b*o.a*fin;                                    // rafagas sobre el prado
   o.rgb*=1.-vec3(.15,.11,.06)*ss(.52,.72,n2(vec2(w.x*.032-T*.075,w.y*.045+3.)))*fin*ss(52.,50.,w.y);}       // sombra de nubes
