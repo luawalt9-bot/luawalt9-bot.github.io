@@ -51,7 +51,7 @@ h2{font-size:max(34px,4.6cqw)}p{max-width:48ch;margin-top:max(8px,.9cqw);font-si
 .btn{display:inline-flex;align-items:center;min-height:52px;margin-top:20px;padding:0 26px;background:#ffd02e;color:#10233a;font:700 18px Rowdies,sans-serif;text-decoration:none;--c:#b98500;box-shadow:0 7px 0 var(--c),0 7px 0 3px rgb(8 14 28/.62),var(--borde),var(--cae);transition:transform .12s,box-shadow .12s}
 .idioma{position:absolute;top:18px;right:max(18px,2cqw);margin:0;min-height:44px;padding:0 18px;font-size:16px;background:#fff;--c:#b9c2d0}
 .btn:hover{transform:translateY(-2px);box-shadow:0 9px 0 var(--c),0 9px 0 3px rgb(8 14 28/.62),var(--borde),var(--cae)}.btn:active{transform:translateY(5px);box-shadow:0 2px 0 var(--c),0 2px 0 3px rgb(8 14 28/.62),var(--borde),0 5px 10px rgb(0 0 0/.5)}
-.btn.osc{background:#fff;--c:#b9c2d0}.btns{display:flex;flex-wrap:wrap;gap:0 20px}.legal{font-size:15px;margin-top:40px;max-width:none}
+button.btn{border:0;cursor:pointer}#discord{min-width:232px;justify-content:center}.btn.osc{background:#fff;--c:#b9c2d0}.btns{display:flex;flex-wrap:wrap;gap:0 20px}.legal{font-size:15px;margin-top:40px;max-width:none}
 .brasa,.luz{left:calc(var(--dx) + var(--u)*var(--x));top:calc(var(--u)*var(--p) + var(--S));width:max(5px,calc(var(--u)*.5));aspect-ratio:1;border-radius:50%;pointer-events:none}
 .brasa{background:#ffd34a;box-shadow:0 0 10px 3px #ff7a1f;animation:sube 7s linear infinite}@keyframes sube{to{transform:translate(20px,calc(var(--u)*-34)) scale(0)}}
 .luz{background:#d8ffe9;box-shadow:0 0 12px 5px #54ffd0;animation:vuela 6s ease-in-out infinite alternate}@keyframes vuela{50%{opacity:.35}to{transform:translate(calc(var(--u)*3),calc(var(--u)*-5))}}
@@ -80,6 +80,7 @@ dialog form{display:flex;align-items:center;gap:10px;color:#fff;font:400 20px Ro
 <img class="lejos" data-v=".10" data-b src="../img/lejos.webp" width="2200" height="910" alt="">
 <div class="tierra"><img src="../img/mundo-00.webp" width="1920" height="960" alt="" style="--k:0" fetchpriority="high"><img src="../img/mundo-01.webp" width="1920" height="960" alt="" style="--k:1" fetchpriority="high"><img src="../img/mundo-02.webp" width="1920" height="960" alt="" style="--k:2" loading="lazy"><img src="../img/mundo-03.webp" width="1920" height="960" alt="" style="--k:3" loading="lazy"><img src="../img/mundo-04.webp" width="1920" height="960" alt="" style="--k:4" loading="lazy"><img src="../img/mundo-05.webp" width="1920" height="960" alt="" style="--k:5" loading="lazy"><img src="../img/mundo-06.webp" width="1920" height="960" alt="" style="--k:6" loading="lazy"><img src="../img/mundo-07.webp" width="1920" height="960" alt="" style="--k:7" loading="lazy"><img src="../img/mundo-08.webp" width="1920" height="960" alt="" style="--k:8" loading="lazy"><img src="../img/mundo-09.webp" width="1920" height="960" alt="" style="--k:9" loading="lazy"><img src="../img/mundo-10.webp" width="1920" height="960" alt="" style="--k:10" loading="lazy"><img src="../img/mundo-11.webp" width="1920" height="960" alt="" style="--k:11" loading="lazy"><img src="../img/mundo-12.webp" width="1920" height="960" alt="" style="--k:12" loading="lazy"><img src="../img/mundo-13.webp" width="1920" height="960" alt="" style="--k:13" loading="lazy">
 <i class="vagon" style="background-image:url(../img/vagoneta-oro.webp)"></i><i class="vagon" style="background-image:url(../img/vagoneta-cian.webp);animation-delay:0s,-15s;--q:1"></i><div class="zona" style="--p:276;--h:24"><img src="../img/frente-mina.webp" width="1920" height="461" alt="" loading="lazy"></div>
+<div class="zona" style="--p:314;--h:68"><canvas class="fluido" data-tex="../img/" data-f="314,68,2,0,0,0,0,0,0,0,0,0,0,0,0,0"></canvas></div>
 <div class="zona" style="--p:394;--h:84"><canvas class="fluido" data-tex="../img/" data-f="394,84,1,0,13.5,3.5,402.6,429.4,9.6,2.3,429.4,456.6,19.6,1.8,429.4,456.6"></canvas><img src="../img/frente-agua.webp" width="1920" height="1613" alt="" loading="lazy"></div>
 <div class="zona" style="--p:620;--h:80"><canvas class="fluido" data-f="620,80,0,678,13,3.5,632.6,680.5,88,2.7,635.6,680.5,0,0,0,0"></canvas><img src="../img/frente-lava.webp" width="1920" height="1536" alt="" loading="lazy"></div></div>
 <i class="luz" style="--x:6.0;--p:205.7;animation-duration:6.4s;animation-delay:-1.9s"></i><i class="luz" style="--x:29.3;--p:184.8;animation-duration:6.6s;animation-delay:-6.8s"></i><i class="luz" style="--x:30.2;--p:185.3;animation-duration:8.4s;animation-delay:-5.7s"></i><i class="luz" style="--x:32.1;--p:169.1;animation-duration:6.9s;animation-delay:-6.4s"></i><i class="luz" style="--x:28.3;--p:158.9;animation-duration:8.4s;animation-delay:-4.2s"></i><i class="luz" style="--x:35.5;--p:199.6;animation-duration:5.6s;animation-delay:-4.6s"></i><i class="luz" style="--x:35.5;--p:193.2;animation-duration:8.2s;animation-delay:-5.2s"></i><i class="luz" style="--x:35.2;--p:205.1;animation-duration:6.9s;animation-delay:-3.0s"></i><i class="luz" style="--x:32.8;--p:173.9;animation-duration:5.8s;animation-delay:-2.7s"></i><i class="luz" style="--x:19.7;--p:171.9;animation-duration:9.7s;animation-delay:-5.0s"></i><i class="luz" style="--x:29.3;--p:203.4;animation-duration:5.3s;animation-delay:-2.5s"></i><i class="luz" style="--x:23.9;--p:183.5;animation-duration:7.1s;animation-delay:-1.7s"></i><i class="luz" style="--x:35.1;--p:159.0;animation-duration:6.8s;animation-delay:-3.1s"></i><i class="luz" style="--x:27.3;--p:205.9;animation-duration:7.6s;animation-delay:-1.5s"></i><i class="brasa" style="--x:41.3;--p:671.9;animation-duration:6.8s;animation-delay:-3.8s"></i><i class="brasa" style="--x:34.6;--p:678.9;animation-duration:8.1s;animation-delay:-2.1s"></i><i class="brasa" style="--x:87.4;--p:676.8;animation-duration:9.3s;animation-delay:-5.7s"></i><i class="brasa" style="--x:62.4;--p:678.5;animation-duration:7.5s;animation-delay:-6.2s"></i><i class="brasa" style="--x:90.4;--p:675.1;animation-duration:8.5s;animation-delay:-2.3s"></i><i class="brasa" style="--x:58.0;--p:673.8;animation-duration:6.7s;animation-delay:-3.5s"></i><i class="brasa" style="--x:77.1;--p:688.6;animation-duration:5.6s;animation-delay:-7.4s"></i><i class="brasa" style="--x:11.2;--p:675.4;animation-duration:5.8s;animation-delay:-0.7s"></i><i class="brasa" style="--x:95.7;--p:670.2;animation-duration:8.2s;animation-delay:-1.3s"></i><i class="brasa" style="--x:46.1;--p:680.6;animation-duration:5.7s;animation-delay:-8.3s"></i><i class="brasa" style="--x:85.4;--p:688.9;animation-duration:9.4s;animation-delay:-8.2s"></i><i class="brasa" style="--x:74.0;--p:671.7;animation-duration:5.1s;animation-delay:-2.2s"></i><i class="brasa" style="--x:11.0;--p:664.0;animation-duration:8.1s;animation-delay:-2.1s"></i><i class="brasa" style="--x:72.2;--p:677.7;animation-duration:8.4s;animation-delay:-2.1s"></i><i class="brasa" style="--x:85.2;--p:670.6;animation-duration:6.9s;animation-delay:-8.0s"></i><i class="brasa" style="--x:14.9;--p:677.7;animation-duration:5.0s;animation-delay:-8.2s"></i><i class="brasa" style="--x:62.6;--p:689.8;animation-duration:5.1s;animation-delay:-8.1s"></i><i class="brasa" style="--x:21.3;--p:691.1;animation-duration:7.8s;animation-delay:-6.1s"></i><i class="brillo"></i>
@@ -91,7 +92,7 @@ dialog form{display:flex;align-items:center;gap:10px;color:#fff;font:400 20px Ro
 <section class="capa" id="naves" style="--a:397;--b:454"><div class="gal" style="--r:1.6"><div class="t"><h2>Naves</h2><p>Dos formas de recorrer el cielo del valle.</p></div><div class="visor" role="group" aria-roledescription="galería"><div class="pista" tabindex="0" aria-label="Imágenes, desliza para ver más"><figure data-n="Barco volador"><button class="ver" aria-label="Pantalla completa: Barco volador"><img src="../img/barco.webp" width="960" height="600" alt="Barco de velas rojas y blancas con mascarón de águila y hélices" loading="lazy"></button></figure><figure data-n="Dron"><button class="ver" aria-label="Pantalla completa: Dron"><img src="../img/dron.webp" width="960" height="600" alt="Dron de madera con cuatro hélices volando sobre el río" loading="lazy"></button></figure></div><div class="pie"><b aria-live="polite">Barco volador</b><span>1 / 2</span><button class="ir" data-d="-1" aria-label="Anterior">◀</button><button class="ir" data-d="1" aria-label="Siguiente">▶</button></div><div class="mini"><button aria-label="Barco volador" aria-current="true"><img src="../img/barco.webp" width="960" height="600" alt="" loading="lazy"></button><button aria-label="Dron"><img src="../img/dron.webp" width="960" height="600" alt="" loading="lazy"></button></div></div></div></section>
 <section class="capa" id="lawn" style="--a:481;--b:537"><div class="in"><img src="../img/lawn-g.webp" width="1440" height="810" alt="Un abuelo furioso lanza por los aires a una niña con su bastón" loading="lazy"><div><h2>Get OFF MY LAWN!</h2><p>Un abuelo te manda a volar de un bastonazo. Cuanto más lejos llegas, mejor.</p><p><b>Más de 264.000 visitas</b><br>Publicado por Grandpa Games Zzz</p><a class="btn" href="https://www.roblox.com/games/126263755640614">Jugar<span class="sr"> a Get OFF MY LAWN!</span></a></div></div></section>
 <section class="capa" id="herorush" style="--a:556;--b:616"><div class="in"><img src="../img/herorush-g.webp" width="1440" height="810" alt="Un rey frena un garrote gigante con su escudo" loading="lazy"><div><h2>Hero Rush TD</h2><p>Defensa de torres con héroes.</p><p><b>Ya se puede jugar</b><br>Publicado por Sloppy Night Games Zzz</p><a class="btn" href="https://www.roblox.com/games/91441329461923">Jugar<span class="sr"> a Hero Rush TD</span></a></div></div></section>
-<section class="capa" id="fondo" style="--a:636;--b:676"><div class="t"><h2>Llegaste al fondo</h2><p>Gracias por bajar hasta aquí.</p><div class="btns"><a class="btn" href="https://github.com/luawalt9-bot">GitHub</a><a class="btn osc" href="#cielo">Volver al cielo</a></div><p class="legal">Roblox es una marca de Roblox Corporation. Esta página no está afiliada a Roblox.</p></div></section>
+<section class="capa" id="fondo" style="--a:636;--b:676"><div class="t"><h2>Llegaste al fondo</h2><p>¿Trabajamos juntos? Escríbeme por Discord.</p><div class="btns"><button class="btn" id="discord" aria-live="polite" title="Copiar mi usuario">Discord: luawalt</button><a class="btn osc" href="https://github.com/luawalt9-bot">GitHub</a><a class="btn osc" href="#cielo">Volver al cielo</a></div><p class="legal">Roblox es una marca de Roblox Corporation. Esta página no está afiliada a Roblox.</p></div></section>
 </div>
 </main>
 <dialog aria-label="Imagen ampliada"><img alt=""><form method="dialog"><span></span><button type="button" class="ir" data-d="-1" aria-label="Anterior">◀</button><button type="button" class="ir" data-d="1" aria-label="Siguiente">▶</button><button class="btn">Cerrar</button></form></dialog>
@@ -101,6 +102,8 @@ const lento=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth
 if(lento==='smooth'){const F=[...document.querySelectorAll('[data-v]')];let t=0;const m=()=>{t=0;const y=scrollY;if(y<innerHeight*3)F.forEach(e=>e.style.transform='translateY('+((y-('b' in e.dataset?innerHeight:0))*e.dataset.v).toFixed(1)+'px)')};addEventListener('scroll',()=>{t||=requestAnimationFrame(m)},{passive:true});m()}
 // el cambio de idioma conserva la seccion
 const I=$('.idioma');I.onclick=()=>{const s=[...document.querySelectorAll('section')].filter(e=>e.getBoundingClientRect().top<innerHeight/2).pop();if(s&&s.id!=='cielo')I.hash=s.id};
+// Discord no enlaza perfiles por nombre: el boton copia el usuario
+const Q=$('#discord');Q.onclick=async()=>{try{await navigator.clipboard.writeText('luawalt')}catch{const s=getSelection();s.selectAllChildren(Q);return}Q.textContent='Usuario copiado';clearTimeout(Q.z);Q.z=setTimeout(()=>Q.textContent='Discord: luawalt',1800)};
 const D=$('dialog');let V=null,K=0;
 const amplia=k=>{const f=V.figs[k];if(!f)return;K=k;const i=f.querySelector('.ver img'),g=D.querySelector('img');g.src=i.src;g.alt=i.alt;D.querySelector('span').textContent=f.dataset.n+'  '+(k+1)+' / '+V.figs.length;const[a,b]=D.querySelectorAll('.ir');a.disabled=!k;b.disabled=k===V.figs.length-1;V.va(k,'auto')};
 document.querySelectorAll('.visor').forEach(v=>{
@@ -172,6 +175,40 @@ void lago(inout vec4 o,vec2 w,float px){
  mas(o,clamp(c,0.,1.),m.x);}
 //</LAGO>
 #endif
+#if M==2
+//<ORO>
+// camara del oro: E = tres franjas de p 314-382 (luz A, luz B, hueco de la cueva); Q = p 350-382 (normal x, normal z, metal)
+vec3 fr(vec2 w,float k){return textureLod(E,vec2(w.x/100.,(clamp((w.y-314.)/68.,.002,.998)+k)/3.),0.).rgb;}
+vec3 mt(vec2 w){return w.y<350.2||w.y>381.8?vec3(.5,.5,0):textureLod(Q,vec2(w.x/100.,(w.y-350.)/32.),0.).rgb;}
+float red(vec2 p){float s=0.;for(int i=0;i<3;i++){float f=float(i);p+=vec2(sin(p.y*1.25+T*.35+f*1.7),cos(p.x*1.15-T*.30+f*2.3))*.62;s+=1.-abs(sin(p.x+f)*cos(p.y*.9-f));p=mat2(.8,.6,-.6,.8)*p*1.12;}return pow(ss(.52,.98,s/3.),2.2);}
+void oro(inout vec4 o,vec2 w,float px){
+ vec3 m=mt(w);float me=m.b,bo=ss(314.,319.,w.y),cu=ss(.30,.62,fr(w,2.).r)*(1.-ss(.05,.25,me))*bo;
+ vec2 c=vec2(17.4,361.),q=w-c;float d=length(q*vec2(1.,1.1)),la=.90+.10*sin(T*1.3)*sin(T*.71+1.);
+ // penumbra: apaga la cueva y un poco el oro para que la luz calida mande
+ float ob=(1.-cu)*(1.-ss(.05,.25,me))*bo;mas(o,vec3(.045,.016,.012),cu*(.46+.18*ss(14.,70.,d))+me*.46);vec4 b0=o;
+ // luz calida con sus sombras: pasa despacio de un foco a otro
+ vec3 l=mix(fr(w,0.),fr(w,1.),.5+.5*sin(T*.45));o.rgb+=l*vec3(1.,.93,.80)*la*(1.75-.95*ss(.05,.3,me)-1.15*ob)*bo;
+ // aura detras del cofre: halo que respira y rayos que giran
+ float a=atan(q.x,-q.y),ry=(.5+.5*sin(a*7.+T*.22))*(.5+.5*sin(a*11.-T*.31+1.))+.6*pow(.5+.5*sin(a*4.-T*.13),3.);
+ o.rgb+=cu*(vec3(1.,.58,.14)*(exp(-d*d/90.)*.40+exp(-d/15.)*.17)*la+vec3(1.,.66,.22)*ry*exp(-d/19.)*ss(4.,12.,d)*.42*la);
+ float d2=length((w-vec2(91.,374.))*vec2(1.,1.2));o.rgb+=cu*vec3(1.,.58,.14)*exp(-d2/7.)*.30*la;
+ // reflejos de las monedas bailando en la pared
+ o.rgb+=cu*vec3(1.,.70,.26)*red(w*vec2(.42,.46))*.25*(exp(-d/24.)+.35*ss(355.,378.,w.y));
+ // brillo del metal: bandas de reflejo, foco que se mueve y barrido
+ if(me>.04){vec2 n=m.rg*2.-1.;float nz=sqrt(max(0.,1.-dot(n,n)));vec3 r=vec3(2.*nz*n,2.*nz*nz-1.),k=normalize(vec3(sin(T*.6)*.95,.55,.55));
+  float ba=ss(.55,1.,sin(r.x*3.6+r.y*2.6+w.x*.16-T*.9)),sp=pow(max(dot(r,k),0.),14.),s=fract(w.x*.011+(382.-w.y)*.016-T*.10),b=exp(-pow((s-.5)*15.,2.));
+  o.rgb+=me*me*(vec3(1.,.70,.20)*ba*.22+vec3(1.,.86,.48)*sp*.60+vec3(1.,.90,.58)*b*(.20+.55*ss(-.2,.9,r.y+r.x*.4)));}
+ // destellos de cuatro puntas sobre el oro
+ for(int j=0;j<2;j++){float e=j==0?5.2:7.6;vec2 g=w/e+float(j)*3.7,i=floor(g);float h=h1(i+float(j)*31.),t=T/(3.2+2.6*h)+h*9.,z=floor(t);t=(t-z)*(3.2+2.6*h)/1.3;if(t<1.){
+   vec2 ps=(i+.32+.36*h2(i+z*1.7)-float(j)*3.7)*e;if(mt(ps).b>.4){vec2 v=w-ps;float an=(t-.5)*.7;v=mat2(cos(an),-sin(an),sin(an),cos(an))*v;float A=pow(sin(t*3.1416),2.),R=e*(.17+.13*h)*(.5+.5*A),x=sqrt(abs(v.x)/R)+sqrt(abs(v.y)/R);
+    o.rgb+=(vec3(1.,.97,.82)*ss(1.,.55,x)+vec3(1.,.72,.25)*exp(-dot(v,v)/(R*R*.22))*.55)*A;}}}
+ // polvo de oro que sube
+ for(int j=0;j<3;j++){float e=3.4+float(j)*1.5;vec2 g=vec2(w.x+sin(w.y*.22+T*.4+float(j)*2.)*1.2,w.y+T*(.9+.45*float(j)))/e,i=floor(g);float h=h1(i+float(j)*13.);if(h>.60){vec2 v=(g-i-.25-.5*h2(i+5.))*e;float r=.10+.13*h1(i+8.);
+   o.rgb+=vec3(1.,.78,.32)*(ss(r+px,r-px,length(v))*.8+exp(-dot(v,v)/(r*r*7.))*.35)*(.55+.45*sin(T*1.6+h*50.))*(exp(-d/20.)+.5*exp(-d2/9.))*bo*ss(381.,376.,w.y);}}
+ o.rgb=b0.rgb+(1.-exp(-(o.rgb-b0.rgb)*1.25))*vec3(.98,.92,.82);   // hombro suave: nada se quema
+}
+//</ORO>
+#endif
 #if M==0
 // placas de costra: distancia al borde y numero de placa
 vec3 placas(vec2 p){vec2 i=floor(p),f=fract(p),mr;float d=8.;vec2 mg;for(int y=-1;y<2;y++)for(int x=-1;x<2;x++){vec2 g=vec2(x,y),o=.5+.38*sin(T*.16+6.28*h2(i+g)),r=g+o-f;float k=dot(r,r);if(k<d){d=k;mr=r;mg=g;}}
@@ -203,6 +240,10 @@ void main(){vec2 fc=vec2(gl_FragCoord.x/R.x,1.-gl_FragCoord.y/R.y),w=vec2(fc.x*1
 #if M==1
  if(Y==1)lago(o,w,px);
 #endif
+#if M==2
+ if(Y==1)oro(o,w,px);
+#endif
+#if M<2
  for(int i=0;i<3;i++){vec4 f=F[i];if(f.y<=0.)continue;bool ag=M==1;float t=(w.y-f.z)/(f.w-f.z);if(t<-.05||w.y>f.w+7.)continue;
   float ce=f.x+(ag?.25:.55)*sin(w.y*.11+f.x)+(ag?.0:.18*sin(w.y*.23-T*.5)),an=f.y*(1.+(ag?.22:.10)*sin(w.y*.17+f.x*2.)+(ag?.25*t:.0)+.55*ss(.9,1.,t)+.35*ss(.12,0.,t));
   float s=sign(w.x-ce),bo=(n2(vec2(s*7.+f.x,w.y*(ag?.55:.22)-T*(ag?7.:1.0)))-.5)*(ag?.30:.22),u=(w.x-ce)/an;float x=abs(u)+bo*.6;float a=ss(1.,1.-max(.05,px/an*1.5),x)*ss(-.03,.01,t)*ss(f.w+(ag?.6:1.1),f.w,w.y+(ag?0.:u*u*1.2));
@@ -219,6 +260,7 @@ void main(){vec2 fc=vec2(gl_FragCoord.x/R.x,1.-gl_FragCoord.y/R.y),w=vec2(fc.x*1
     c+=vec3(1.,.35,.05)*ss(.52,.57,k3)*ss(.62,.57,k3)*.55;c=mix(c,vec3(.45,.05,.03),ss(.80,1.,x)*.75);c=mix(c,vec3(1.,.80,.32),ss(.90,1.,t)*.7);}
    mas(o,c,a);}
  }
+#endif
 #if M==1
  { // lamina que corre por la repisa, espuma a bocanadas y ondas en la poza
   float yy=w.y-(F[0].w-.15+.25*sin(w.x*1.1+T*2.)),lx=ss(6.6,7.6,w.x)*ss(22.,21.,w.x);float k=fb(vec2(w.x*.55-sign(w.x-F[0].x)*T*1.6,yy*1.2));vec3 c=mix(vec3(.20,.62,.92),vec3(.95,1.,1.),ss(.46,.60,k));mas(o,c,lx*ss(-.75,-.45,yy)*ss(1.15,.8,yy+.35*sin(w.x*2.3)));
@@ -239,7 +281,7 @@ const monta=c=>{
  const U=n=>g.getUniformLocation(P,n);g.uniform2f(U('Z'),p,h);g.uniform1f(U('L'),l);g.uniform4fv(U('F'),f);const uT=U('T'),uR=U('R');
  let q=1,on=false,ult=0,len=0,nn=0;
  const mide=()=>{const w=Math.round(Math.min(1700,c.clientWidth*Math.min(devicePixelRatio,1.5))*q),a=Math.round(w*h/100);if(c.width!==w||c.height!==a){c.width=w;c.height=a;g.viewport(0,0,w,a);g.uniform2f(uR,w,a)}};
- if(m){let k=0;['lago','lago-mapa'].forEach((n,i)=>{g.uniform1i(U('EQ'[i]),i);const e=new Image;e.onload=()=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);
+ if(m){let k=0;({1:['lago','lago-mapa'],2:['oro','oro-mapa']})[m].forEach((n,i)=>{g.uniform1i(U('EQ'[i]),i);const e=new Image;e.onload=()=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);
   try{g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,e)}catch(x){console.warn(x);return}for(const q of[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T])g.texParameteri(g.TEXTURE_2D,q,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR);if(++k===2){g.uniform1i(U('Y'),1);c.lista=1;pinta(20)}};e.src=c.dataset.tex+n+'.webp'})}
  const pinta=c.pinta=t=>{mide();g.uniform1f(uT,t);g.drawArrays(g.TRIANGLES,0,3)};
  // 30 imagenes por segundo; si el equipo no llega, baja la resolucion
